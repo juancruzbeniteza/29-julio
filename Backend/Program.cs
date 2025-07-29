@@ -1,3 +1,5 @@
 ﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+int number = 3;
+int resultado = number + 4;
+Console.WriteLine(resultado);
 

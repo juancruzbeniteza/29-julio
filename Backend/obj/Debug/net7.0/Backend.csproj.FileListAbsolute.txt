@@ -1,0 +1,15 @@
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/bin/Debug/net7.0/Backend
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/bin/Debug/net7.0/Backend.deps.json
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/bin/Debug/net7.0/Backend.runtimeconfig.json
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/bin/Debug/net7.0/Backend.dll
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/bin/Debug/net7.0/Backend.pdb
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/obj/Debug/net7.0/Backend.csproj.AssemblyReference.cache
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/obj/Debug/net7.0/Backend.GeneratedMSBuildEditorConfig.editorconfig
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/obj/Debug/net7.0/Backend.AssemblyInfoInputs.cache
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/obj/Debug/net7.0/Backend.AssemblyInfo.cs
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/obj/Debug/net7.0/Backend.csproj.CoreCompileInputs.cache
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/obj/Debug/net7.0/Backend.dll
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/obj/Debug/net7.0/refint/Backend.dll
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/obj/Debug/net7.0/Backend.pdb
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/obj/Debug/net7.0/Backend.genruntimeconfig.cache
+/Users/juancruzbenitezarce/Desktop/Facultad/Back/Backend/Backend/obj/Debug/net7.0/ref/Backend.dll
